@@ -40,5 +40,5 @@ I build premium websites, clean portfolios, secure digital foundations, and prac
 - Portfolio: [rajarampandit.com.np](https://rajarampandit.com.np)
 - GitHub: [Codewith-Raja](https://github.com/Codewith-Raja)
 - LinkedIn: [Raja Ram Pandit](https://www.linkedin.com/in/rajaram-pandit-54930b310)
-- Instagram: [rajaofficial_88](https://www.instagram.com/rajaofficial_88)
+- Instagram: [rj6p88](https://www.instagram.com/rj6p88)
 - Email: [rp.rajaram.pandit@gmail.com](mailto:rp.rajaram.pandit@gmail.com)
